@@ -11,8 +11,9 @@
 
 > cognom : Landeira Gaite 
 
-classe : 1-c
-modalitat : tecnologic
+-# classe : 1-c
+
+-# modalitat : tecnologic
 
 
 
