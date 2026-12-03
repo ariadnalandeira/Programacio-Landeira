@@ -1,1 +1,29 @@
+# MASTER MIND (Alguns comands buscados)
+
+
+
+import random
+
+contrasena = [random.randint(0,9), random.randint(0,9), random.randint(0,9)]
+
+while True:
+
+    intento = input("Introduce la contraseña: ")
+    intento = [int(intento[0]), int(intento[1]), int(intento[2])]
+
+    if intento == contrasena:
+        print("¡CONTRASEÑA CORRECTA!")
+        break
+
+    for i in range(3):
+
+        if intento[i] == contrasena[i]:
+            print("Posición correcta")
+
+        elif intento[i] in contrasena:
+            print("Posición incorrecta")
+
+        else:
+            print("Número incorrecto")
+
 
