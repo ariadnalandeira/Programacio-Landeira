@@ -1,29 +1,54 @@
 # MASTER MIND (Alguns comands buscados)
 
-
-
 import random
 
-contrasena = [random.randint(0,9), random.randint(0,9), random.randint(0,9)]
+# Crear contraseña
+numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+random.shuffle(numeros)
 
-while True:
+contrasena = numeros[:4]
 
-    intento = input("Introduce la contraseña: ")
-    intento = [int(intento[0]), int(intento[1]), int(intento[2])]
+intentos = 10
+ganado = False
 
-    if intento == contrasena:
-        print("¡CONTRASEÑA CORRECTA!")
-        break
+print("MASTERMIND")
+print("Adivina la contraseña de 4 digitos")
+print("Tienes 10 intentos")
 
-    for i in range(3):
+while intentos > 0 and ganado == False:
 
-        if intento[i] == contrasena[i]:
-            print("Posición correcta")
+    respuesta = input("Introduce 4 digitos: ")
 
-        elif intento[i] in contrasena:
-            print("Posición incorrecta")
+    if len(respuesta) != 4 or not respuesta.isdigit():
+        print("Introduce exactamente 4 digitos")
+    
+    else:
+        aciertos = 0
+        posicion = 0
+
+        for i in range(4):
+            numero = int(respuesta[i])
+
+            if numero == contrasena[i]:
+                aciertos = aciertos + 1
+                posicion = posicion + 1
+
+            elif numero in contrasena:
+                aciertos = aciertos + 1
+
+        if posicion == 4:
+            print("HAS GANADO!")
+            ganado = True
 
         else:
-            print("Número incorrecto")
+            print("Numeros correctos:", aciertos)
+            print("En posicion correcta:", posicion)
+
+            intentos = intentos - 1
+            print("Intentos restantes:", intentos)
+
+if ganado == False:
+    print("HAS PERDIDO")
+    print("La contraseña era:", contrasena)
 
 
