@@ -1,13 +1,16 @@
-# MASTER MIND (Alguns comands buscados)
+#MASTER MIND (Alguns comands buscados)
 
 import random
 
-# Crear contraseña
-numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
-random.shuffle(numeros)
+numeros = []
 
-contrasena = numeros[:4]
+while len(numeros) < 4:
+    numero = random.randint(0,9)
 
+    if numero not in numeros:
+        numeros.append(numero)
+
+contrasena = numeros
 intentos = 10
 ganado = False
 
@@ -50,5 +53,3 @@ while intentos > 0 and ganado == False:
 if ganado == False:
     print("HAS PERDIDO")
     print("La contraseña era:", contrasena)
-
-
