@@ -16,7 +16,7 @@
 - modalitat : tecnologic
 
 
-<img width="1194" height="160" alt="245de754089c8ed42c1be675c93bea9f" src="https://github.com/user-attachments/assets/b9909386-43cf-4baa-92f7-34e9a6d7fa6b" />
+<img width="160" height="160" alt="245de754089c8ed42c1be675c93bea9f" src="https://github.com/user-attachments/assets/b9909386-43cf-4baa-92f7-34e9a6d7fa6b" />
 
 
  # <img width="30" height="30" alt="893698-swanprincessfloat" src="https://github.com/user-attachments/assets/d3704fe8-8510-4aca-aa8b-3f57c3813bc4" /> Programes : 
