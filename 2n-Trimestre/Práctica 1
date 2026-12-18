@@ -1,10 +1,12 @@
-n = input ("Posa el teu nom: ")
-entradas = int(input("Quantes entrades vols comprar? "))
-preu_entradas = float(input("Quin és el preu de les entrades? "))
+# Practica 1. 
+n = input ("nom: ")
+entradas = int(input("Quantes entrades vols? "))
+preu_entradas = float(input("Preu per entrada "))
 if entradas > 4:
     preu_entradas = preu_entradas - 5
-    print("Descompte Aplicat! El preu final és: ", preu_entradas)
+    print("Descompte Aplicat! ", preu_entradas)
 else:
-    print("Descompte no aplicat. El preu final és: ", preu_entradas)
+    print("sense descompte: ", preu_entradas)
     preu_entradas = preu_entradas
 print("Hola ", n, " el preu final de les teves entrades és de: ", preu_entradas * entradas, "€")
+
