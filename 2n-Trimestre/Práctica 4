@@ -1,0 +1,24 @@
+# Práctica 4 
+
+
+import random
+
+numero = random.randint(1, 10)
+intentos = 0
+
+while intentos < 4:
+    numero_adivinat = int(input("Endevina el número (1-10): "))
+    intentos += 1
+
+    if numero_adivinat == numero:
+        print("Enhorabona! L'has encertat!")
+        break
+    elif numero_adivinat < numero:
+        print("És més gran!")
+    else:
+        print("És més petit!")
+
+if intentos == 4 and numero_adivinat != numero:
+    print("Has esgotat els intents!")
+    print("El número era:", numero)
+
