@@ -1,0 +1,15 @@
+#Practica 2
+
+llista = [12, 7, 5, 20, 33, 8, 14, 9]
+suma_parells = 0
+comptador_senar = 0
+
+for i in range(len(llista)):
+   if llista[i] % 2 == 0:
+    print(llista[i], "parell trobat")
+    suma_parells += llista[i]
+   else:
+     comptador_senar += 1
+
+print("La suma dels nombres parells és:", suma_parells)
+print("El nombre de nombres senars és:", comptador_senar)
