@@ -1,0 +1,11 @@
+#Práctica 3 "Multiples de 3 i limit de range"
+
+
+inici = int(input("Número inicial: "))
+fi = int(input("Número final: "))
+
+print("multiples de 3 trobats")
+
+for num in range(inici, fi + 1):
+    if num % 3 == 0:
+        print(num)
